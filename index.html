@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>DOM + ES6 Project</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>DOM + ES6 Project</h1>
+
+<div class="card">
+    <h2>DOM Manipulation</h2>
+
+    <div id="box1">Original innerHTML</div>
+    <div id="box2">Original textContent</div>
+
+    <button onclick="changeContent()">Change Content</button>
+</div>
+
+<div class="card">
+    <p id="demo">Style me using DOM</p>
+    <button onclick="changeStyle()">Change Style</button>
+</div>
+
+<div class="card">
+    <h2>ES6 Features</h2>
+
+    <button onclick="showLetConst()">let & const</button>
+    <button onclick="showArrow()">Arrow Function</button>
+    <button onclick="showDestructuring()">Destructuring</button>
+    <button onclick="showSpread()">Spread Operator</button>
+    <button onclick="showPromise()">Promise</button>
+
+    <p id="output"></p>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
